@@ -21,43 +21,45 @@ li { margin: .3rem 0; }
 <body>
 <main>
 <h1>Privacy Policy — EditorCut</h1>
-<p><strong>Effective date:</strong> October 31, 2026 <strong>Contact:</strong> digimarkets@gmail.com</p>
-<p>EditorCut ("the app") is a free photo and video editor for Android. This policy explains what data the app does and does not handle.</p>
+<p><strong>Effective date:</strong> November 2, 2026 <strong>Contact:</strong> digimarkets@gmail.com</p>
+<p>EditorCut ("the app") is a free, ad-supported photo and video editor for Android. This policy explains what data the app does and does not handle.</p>
 <h2>1. Your photos, videos and audio stay on your device</h2>
 <ul>
-<li>All editing, exporting and AI processing happens <strong>on your device</strong>.</li>
+<li>All editing, exporting and AI processing happens <strong>on your device</strong>, even though the app needs an internet connection (section 3).</li>
 <li>The app never uploads your photos, videos, audio, projects or captions to us or to anyone else.</li>
 <li>The app has no user accounts, no sign-up and no login.</li>
 <li>We (the developer) do not operate any server that receives your content.</li>
 </ul>
 <h2>2. Data collected by advertising (Google AdMob)</h2>
-<p>Test versions of the app do not show ads yet; this section applies once ads are switched on.</p>
-<p>The app is funded by ads served by Google AdMob. To show ads, measure them and prevent fraud, the Google Mobile Ads SDK may collect and share with Google:</p>
+<p>The app is funded by ads served by Google AdMob. For advertising, analytics and fraud prevention, the Google Mobile Ads SDK automatically collects the following and shares it with Google:</p>
 <ul>
-<li>Device identifiers, including the Android advertising ID</li>
-<li>IP address (which can indicate approximate location)</li>
-<li>App interactions with ads (views, taps) and app launch information</li>
-<li>Diagnostic and performance data (for example crash and latency data from the ads SDK)</li>
+<li><strong>Device and account identifiers:</strong> the Android advertising ID, the app set ID and, where applicable, other identifiers related to a signed-in account</li>
+<li><strong>IP address</strong>, which can be used to estimate the general location of the device</li>
+<li><strong>App and ad interactions</strong>, such as app launches, taps and video views</li>
+<li><strong>Diagnostics</strong>, such as app and ads SDK performance, launch time, hang rate and energy use</li>
 </ul>
+<p>This data is encrypted in transit. None of it includes your photos, videos or audio.</p>
 <p>Google's use of this data is described at <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a> and <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.</p>
 <h3>Your choices</h3>
 <ul>
-<li>Where the law requires it (for example the EEA, UK, Switzerland and some US states) the app asks for your consent before requesting ads, using Google's User Messaging Platform.</li>
+<li>The app uses Google's User Messaging Platform (UMP) to check whether your consent is needed. Where the law requires it (for example the EEA, UK, Switzerland and some US states) it asks for your choice before any ad is requested. No ads are requested until UMP allows it. This check contacts Google and includes your IP address.</li>
 <li>You can change your choice at any time in <strong>Settings → Privacy &amp; ad choices</strong>.</li>
 <li>You can reset or delete your advertising ID in Android <strong>Settings → Privacy → Ads</strong>.</li>
-<li>The app works fully offline; no ads are shown and no ad data is sent without a network connection.</li>
 </ul>
-<h2>3. AI model downloads</h2>
+<h2>3. Internet connection</h2>
+<p>The app needs an internet connection to start and to save or export. Your connection is used for ads, for the consent check above and for the downloads below, never to send your media. If the connection drops while you edit, you can keep working and your projects keep saving on your device; the app asks you to reconnect when you save or export.</p>
+<h2>4. AI model downloads</h2>
 <p>Some AI tools need a model file that is downloaded the first time you use the tool. This is a plain file download over HTTPS. Nothing about you or your media is sent, other than the technical information any download involves (such as your IP address, seen by the file host).</p>
-<h2>4. Permissions</h2>
+<h2>5. Permissions</h2>
 <p>Every permission below is used only on your device. Nothing it gives access to is uploaded.</p>
 <ul>
 <li><strong>Photos and videos (READ_MEDIA_IMAGES; "Storage" on Android 12 and older):</strong> only for the app's built-in gallery. You can instead use the Android photo picker, which needs no permission and only shows the app the items you pick.</li>
 <li><strong>Camera:</strong> only when you choose to take a photo or scan a document or QR code inside the app.</li>
 <li><strong>Notifications and foreground service:</strong> to show the progress of saving, exporting and processing, and to keep that work running if you leave the app.</li>
-<li><strong>Internet:</strong> for ads, for AI model downloads (section 3), and for app updates through Google Play. If you turn on <strong>Link previews</strong> (off by default), the app loads the web page of a link found in an image (for example in a QR code) to show its title and picture.</li>
+<li><strong>Advertising ID:</strong> read by the Google Mobile Ads SDK for advertising (section 2).</li>
+<li><strong>Internet:</strong> for ads, the consent check, AI model downloads (section 4) and ML Kit diagnostics (section 6). If you turn on <strong>Link previews</strong> (off by default), the app loads the web page of a link found in an image (for example in a QR code) to show its title and picture.</li>
 </ul>
-<h2>5. Google ML Kit (on-device recognition)</h2>
+<h2>6. Google ML Kit (on-device recognition)</h2>
 <p>Some on-device features - the document scanner, automatic background removal and QR/barcode scanning - use Google ML Kit. The recognition itself runs entirely on your device; <strong>no photos, videos or audio are sent anywhere.</strong></p>
 <p>To keep these features working, ML Kit sends Google technical diagnostics only:</p>
 <ul>
@@ -68,14 +70,14 @@ li { margin: .3rem 0; }
 <li>a per-installation identifier.</li>
 </ul>
 <p>This information is encrypted in transit and is not shared with third parties. Google describes it at <a href="https://developers.google.com/ml-kit/android-data-disclosure">https://developers.google.com/ml-kit/android-data-disclosure</a>.</p>
-<p>If Google Play services is not available on your device, EditorCut uses fully offline alternatives for these features instead, and ML Kit sends nothing.</p>
-<h2>6. Analytics and crash reporting</h2>
-<p>The app contains no analytics or crash-reporting service from us. The only third-party data collection is the advertising described in section 2 and the ML Kit diagnostics described in section 5.</p>
-<h2>7. Children</h2>
+<p>If Google Play services is not available on your device, EditorCut uses on-device alternatives for these features instead, and ML Kit sends nothing.</p>
+<h2>7. Analytics and crash reporting</h2>
+<p>The app contains no analytics or crash-reporting service from us. The only third-party data collection is the advertising described in section 2 and the ML Kit diagnostics described in section 6.</p>
+<h2>8. Children</h2>
 <p>The app is not directed at children under 13 (or the equivalent minimum age in your country) and is not part of Google Play's "Designed for Families" programme.</p>
-<h2>8. Data retention and deletion</h2>
-<p>Because we do not collect or store your data, we have nothing to delete. Your projects and exported files live on your device; uninstalling the app or clearing its storage removes the app's private data. Exported files you saved to your gallery remain until you delete them.</p>
-<h2>9. Changes</h2>
+<h2>9. Data retention and deletion</h2>
+<p>We do not receive or store your data, so we have nothing to delete. Data handled by Google is covered by the Google policies linked in section 2. Your projects and exported files live on your device; uninstalling the app or clearing its storage removes the app's private data. Exported files you saved to your gallery remain until you delete them.</p>
+<h2>10. Changes</h2>
 <p>If this policy changes, the new version will be published at the same URL with a new effective date.</p>
 </main>
 </body>
