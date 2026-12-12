@@ -21,7 +21,7 @@ li { margin: .3rem 0; }
 <body>
 <main>
 <h1>Privacy Policy — EditorCut</h1>
-<p><strong>Effective date:</strong> November 2, 2026 <strong>Contact:</strong> digimarkets@gmail.com</p>
+<p><strong>Effective date:</strong> December 13, 2026 <strong>Contact:</strong> digimarkets@gmail.com</p>
 <p>EditorCut ("the app") is a free, ad-supported photo and video editor for Android. This policy explains what data the app does and does not handle.</p>
 <h2>1. Your photos, videos and audio stay on your device</h2>
 <ul>
@@ -49,15 +49,17 @@ li { margin: .3rem 0; }
 <h2>3. Internet connection</h2>
 <p>The app needs an internet connection to start and to save or export. Your connection is used for ads, for the consent check above and for the downloads below, never to send your media. If the connection drops while you edit, you can keep working and your projects keep saving on your device; the app asks you to reconnect when you save or export.</p>
 <h2>4. AI model downloads</h2>
-<p>Some AI tools need a model file that is downloaded the first time you use the tool. This is a plain file download over HTTPS. Nothing about you or your media is sent, other than the technical information any download involves (such as your IP address, seen by the file host).</p>
+<p>Some AI tools need a model file that is downloaded the first time you use the tool. This is a plain file download over HTTPS. Nothing about you or your media is sent, other than the technical information any download involves (such as your IP address, seen by the file host). Models come from the EditorCut release page on GitHub, or, if that is not reachable, from Hugging Face (huggingface.co). Every model is checked against a fingerprint built into the app.</p>
+<p><strong>Free songs.</strong> When you play or use a song from Free songs in the video editor, the song file is downloaded once from the EditorCut release page on GitHub (github.com and GitHub's file host) over HTTPS and kept on your phone. As with model downloads, nothing about you or your videos is sent; GitHub sees the technical information of any download (such as your IP address). Every file is checked against a fingerprint built into the app.</p>
 <h2>5. Permissions</h2>
 <p>Every permission below is used only on your device. Nothing it gives access to is uploaded.</p>
 <ul>
 <li><strong>Photos and videos (READ_MEDIA_IMAGES; "Storage" on Android 12 and older):</strong> only for the app's built-in gallery. You can instead use the Android photo picker, which needs no permission and only shows the app the items you pick.</li>
 <li><strong>Camera:</strong> only when you choose to take a photo or scan a document or QR code inside the app.</li>
+<li><strong>Microphone (RECORD_AUDIO):</strong> only when you tap <strong>Record voice</strong> in the video editor, to record a voice-over. The app asks for it at that moment, never at start. The recording is saved in the app&#39;s own storage on your phone, is used only in your video, and is never uploaded. Music you add is picked with the Android file picker, which needs no permission and only gives the app that one file.</li>
 <li><strong>Notifications and foreground service:</strong> to show the progress of saving, exporting and processing, and to keep that work running if you leave the app.</li>
 <li><strong>Advertising ID:</strong> read by the Google Mobile Ads SDK for advertising (section 2).</li>
-<li><strong>Internet:</strong> for ads, the consent check, AI model downloads (section 4) and ML Kit diagnostics (section 6). If you turn on <strong>Link previews</strong> (off by default), the app loads the web page of a link found in an image (for example in a QR code) to show its title and picture.</li>
+<li><strong>Internet:</strong> for ads, the consent check, AI model and Free songs downloads (section 4) and ML Kit diagnostics (section 6). If you turn on <strong>Link previews</strong> (off by default), the app loads the web page of a link found in an image (for example in a QR code) to show its title and picture.</li>
 </ul>
 <h2>6. Google ML Kit (on-device recognition)</h2>
 <p>Some on-device features - the document scanner, automatic background removal and QR/barcode scanning - use Google ML Kit. The recognition itself runs entirely on your device; <strong>no photos, videos or audio are sent anywhere.</strong></p>
